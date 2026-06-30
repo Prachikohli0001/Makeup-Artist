@@ -1,0 +1,231 @@
+ /* Responsive styles */
+        @media screen and (max-width: 992px) {
+            .top-header {
+                padding: 0 20px;
+            }
+            
+            .navbar {
+                padding: 15px 20px;
+            }
+            
+            .nav-links li {
+                margin: 0 15px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .contact-info {
+                font-size: 12px;
+            }
+            
+            .separator {
+                margin: 0 10px;
+            }
+            
+            .social-icons a {
+                font-size: 16px;
+                margin: 0 5px;
+            }
+            .navbar{
+                flex-direction: row;
+            }
+            .logo-container{
+                flex-direction: row;
+            }
+            
+            .nav-links {
+                position: absolute;
+                right: 0;
+                top: 120px;
+                background-color: white;
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                padding: 20px 0;
+                clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+                transition: clip-path 0.5s ease;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-links.active {
+                clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+                 font-family:'Times New Roman', Times, serif;
+            }
+            
+            .hamburger {
+                display: flex;
+            }
+            
+            .logo {
+                width: 120px;
+                height: 70px;
+                font-size: 20px;
+            }
+            
+            .logo-text {
+                font-size: 16px;
+                 padding-left: 25px;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            .contact-info {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .separator {
+                display: none;
+            }
+            
+            .contact-info div {
+                margin: 3px 0;
+            }
+            
+            .top-header {
+                height: 70px;
+                padding: 10px 20px;
+            }
+            
+            .navbar {
+                top: 70px;
+            }
+            
+            .logo {
+                width: 100px;
+                height: 60px;
+                font-size: 18px;
+            }
+            
+            .logo-text {
+                font-size: 14px;
+            }
+             .logo-text {
+                
+                 padding-left: 15px;
+                 padding-right: 15px;
+                 font-size: 14px;
+            }
+        }
+
+        @media screen and (max-width: 289px){
+             .logo-text {
+               display: none;
+            }
+            .social-icons a {
+            color: #FFE8CD;
+            margin: 2px 8px;
+            font-size: 1px;
+            transition: color 0.3s;
+        }
+        }
+
+        /* Tablet ke liye */
+    @media (max-width: 1052px) {
+      .box {
+        flex: 1 1 100%; /* ek box ek row me */
+        height: 400px;
+      }
+    }
+
+    /* Mobile ke liye */
+    @media (max-width: 600px) {
+      .box {
+        flex: 1 1 100%; /* ek box ek row me */
+        height: 300px;
+      }
+    }
+/* Responsive */
+    @media (max-width: 992px) {
+      .makeup-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .image-container {
+        flex-direction: column;
+        position: relative;
+      }
+
+      .big-box {
+        margin-bottom: 20px;
+      }
+
+      .small-box {
+        position: static; /* overlap hat gaya */
+        margin-top: 10px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .headline {
+        font-size: 28px;
+      }
+      .text-content h2 {
+        font-size: 22px;
+      }
+      .big-box {
+        width: 250px;
+        height: 300px;
+      }
+      .small-box {
+        width: 200px;
+        height: 250px;
+      }
+      .text-content button{
+        margin-top: 30px;
+      }
+    }
+     /* Responsive */
+    @media (max-width: 1024px) {
+      .services-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .services-container {
+        grid-template-columns: 1fr;
+      }
+      .services-section h2 {
+        font-size: 30px;
+      }
+    }
+     /* Responsive */
+    @media (max-width:992px) {
+      .client-box { max-width: 200px; }
+    }
+    @media (max-width:768px) {
+      .client-box { max-width: 220px; }
+    }
+     /* Responsive Design */
+    @media (max-width: 768px){
+      .footer-main{
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .footer-right{
+        gap: 30px;
+      }
+    }
+    @media (max-width: 480px){
+      footer{
+           padding: 20px;
+           
+
+      }
+     .footer-img{
+        width: 100px;
+        height: 80px;
+        padding-left: -15px;
+      }
+      .footer-right{
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+    }

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services Section</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .services-section {
+      padding: 50px 40px;
+      text-align: center;
+    }
+
+    .services-section h2 {
+      font-size: 40px;
+      margin-bottom: 40px;
+      font-weight: bold;
+      font-family:'Times New Roman', Times, serif;
+    }
+
+    .swiper {
+      width: 100%;
+      padding-bottom: 40px;
+    }
+
+    .swiper-slide {
+      /* background: #f9f9f9; */
+      border-radius: 10px;
+      width: 300px;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: 90%;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .service-text {
+      padding: 10px;
+      font-size: 18px;
+      font-weight: 500;
+       font-family:'Times New Roman', Times, serif;
+    }
+
+    .view-btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #000000;
+      color: #fff;
+      border: none;
+      border-radius: 1px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+       font-family:'Times New Roman', Times, serif;
+    }
+
+    .view-btn:hover {
+      background: #ffffff;
+      color: #000;
+      font-weight: 500;
+      border: solid 1px grey;
+    }
+    .swiper-button-prev,.swiper-button-next{
+     color: rgb(0, 114, 132);
+    }
+
+    /* Responsive Swiper breakpoints */
+    @media (max-width: 768px) {
+      .services-section h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="services-section">
+    <h2>SERVICES</h2>
+
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <!-- Service Box 1 -->
+        <div class="swiper-slide">
+          <img src="images/pexels-1054048-13031904.jpg" alt="Bridal Makeup">
+          <div class="service-text">Engagement Makeup</div>
+        </div>
+
+        <!-- Service Box 2 -->
+        <div class="swiper-slide">
+          <img src="images/pexels-skgphotography-29351977.jpg" alt="Party Makeup">
+          <div class="service-text">Bridal Makeup</div>
+        </div>
+
+        <!-- Service Box 3 -->
+        <div class="swiper-slide">
+          <img src="images/pexels-yankrukov-7312282.jpg" alt="HD Makeup">
+          <div class="service-text">HD Makeup</div>
+        </div>
+
+        <!-- Service Box 4 -->
+        <div class="swiper-slide">
+          <img src="images/pexels-wolrider-32632250.jpg" alt="Airbrush Makeup">
+          <div class="service-text">christians bride</div>
+        </div>
+      </div>
+
+      <!-- Navigation buttons -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+    <!-- View More Button -->
+    <button class="view-btn">View More Services</button>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 4,
+      spaceBetween: 15,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1,
+        },
+        600: {
+          slidesPerView: 2,
+        },
+        1024: {
+          slidesPerView: 4,
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+
+

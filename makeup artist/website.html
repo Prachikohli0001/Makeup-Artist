@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Clients</title>
+
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"/>
+  <!-- Font Awesome for Stars -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .clients-section {
+      text-align: center;
+      padding: 50px 20px;
+      background: #f9f9f9;
+    }
+
+    .clients-section h2 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .client-box {
+      background: #fff;
+      border-radius: 15px;
+      padding: 15px 10px; /* height kam */
+      margin: 10px auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      max-width: 200px; /* width kam */
+      
+    }
+
+    .client-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .client-box img {
+      width: 120px;
+      height: 160px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 2px solid #e0e0e0;
+    }
+
+    .client-box h3 {
+      font-size: 16px;
+      color: #222;
+      margin-bottom: 3px;
+    }
+
+    .client-box span {
+      display: block;
+      font-size: 13px;
+      color: #777;
+      margin-bottom: 8px;
+    }
+
+    .client-box p {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 10px;
+      line-height: 1.4;
+      height: 40px; /* review text fixed height */
+      overflow: hidden;
+    }
+
+    .stars {
+      color: #FFD700;
+      font-size: 14px;
+    }
+
+    /* Responsive */
+    @media (max-width:992px) {
+      .client-box { max-width: 200px; }
+    }
+    @media (max-width:768px) {
+      .client-box { max-width: 220px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="clients-section">
+    <h2>Happy Clients</h2>
+    <div class="owl-carousel">
+      
+      <!-- Review 1 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=1" alt="Client">
+        <h3>Ananya Sharma</h3>
+        <span>Bridal Makeup</span>
+        <p>"Makeup was flawless and long-lasting."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=2" alt="Client">
+        <h3>Riya Kapoor</h3>
+        <span>Party Makeup</span>
+        <p>"Loved my glam look! Subtle yet stunning."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=3" alt="Client">
+        <h3>Priya Mehta</h3>
+        <span>Engagement Makeup</span>
+        <p>"Natural glowing look, I felt confident."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=4" alt="Client">
+        <h3>Sneha Verma</h3>
+        <span>Reception Makeup</span>
+        <p>"Perfect in pictures and in person."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 5 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=5" alt="Client">
+        <h3>Neha Singh</h3>
+        <span>Casual Makeup</span>
+        <p>"Lightweight and natural makeup."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 6 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=6" alt="Client">
+        <h3>Meera Joshi</h3>
+        <span>Bridal Makeup</span>
+        <p>"The makeup artist was very professional."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 7 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=7" alt="Client">
+        <h3>Kritika Malhotra</h3>
+        <span>Engagement Makeup</span>
+        <p>"Simple yet elegant look, loved it."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 8 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=8" alt="Client">
+        <h3>Sanya Arora</h3>
+        <span>Party Makeup</span>
+        <p>"The eye makeup was just perfect."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+      <!-- Review 9 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=9" alt="Client">
+        <h3>Shivani Gupta</h3>
+        <span>Reception Makeup</span>
+        <p>"Got compliments the whole evening."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+      </div>
+
+      <!-- Review 10 -->
+      <div class="client-box">
+        <img src="https://i.pravatar.cc/120?img=10" alt="Client">
+        <h3>Pooja Nair</h3>
+        <span>Casual Makeup</span>
+        <p>"Quick and fresh look, highly recommended."</p>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+          <i class="fa-regular fa-star"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- jQuery & Owl Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+  <script>
+    $(".owl-carousel").owlCarousel({
+      loop: true,
+      margin: 15,
+      nav: true,
+      dots: true,
+      autoplay: true,
+      autoplayTimeout: 4000,
+      responsive:{
+        0:{ items:1 },
+        600:{ items:2 },
+        1000:{ items:5 }  /* 👈 ek time 5 card */
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+
+
